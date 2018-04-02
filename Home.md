@@ -1,3 +1,5 @@
+# Yoga Alice Wiki
+
 ## General documentation
 
 - [Tree](https://github.com/lfoussat/yoga-alice/wiki/Tree)
