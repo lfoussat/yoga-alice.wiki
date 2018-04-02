@@ -1,3 +1,5 @@
+- **Id** : `Number`
 - **Title** : `String`
 - **Description** : `String`
 - **Picture** : `String`
+- **CreatedAt** : `Date`
