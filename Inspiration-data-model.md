@@ -1,0 +1,3 @@
+- **Title** : `String`
+- **Description** : `String`
+- **Picture** : `String`
