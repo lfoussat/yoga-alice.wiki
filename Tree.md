@@ -4,8 +4,8 @@
 - Stages 
 - Shiatsu
 - Inspirations
-* Inspiration 1
--- Inspiration 2
--- Inspiration 3
--- etc..
+* * Inspiration 1
+* * Inspiration 2
+* * Inspiration 3
+* * etc..
 - Réserver (contact) 
